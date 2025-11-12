@@ -4,7 +4,7 @@ const fetch = require('node-fetch');
 const path = require('path');
 
 const app = express();
-
+//this is for testing
 // connection bna diya
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
